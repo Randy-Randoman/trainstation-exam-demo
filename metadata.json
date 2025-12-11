@@ -1,0 +1,8 @@
+{
+  "name": "TrainStation Pro",
+  "description": "A high-touch, AI-enhanced prototype connecting elite specialists with Labs. Features 'Velvet Rope' access, Lab Console, and Expert Portfolio Builder.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
